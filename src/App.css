@@ -1,0 +1,36 @@
+#root {
+  font-family: "Lexend", sans-serif;
+}
+h1{
+  display: flex;
+  justify-content: center
+}
+h2{
+  display: flex;
+  justify-content: center;
+}
+.obs{
+  font-style: italic;
+  font-size: small;
+  color: #686868;
+  display: flex;
+  justify-content: center;
+}
+img{
+  margin-left: 45rem;
+  cursor: pointer;
+}
+h3{
+  display: flex;
+  justify-content: center;
+}
+
+.estilo-vermelha{
+color: #991212;
+}
+.estilo-verde{
+  color: #0d9b0d;
+}
+.estilo-amarela{
+  color: #c0c239;
+}
